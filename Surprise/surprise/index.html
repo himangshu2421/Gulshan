@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Madam ji 💗</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&family=Dancing+Script:wght@600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background Music -->
+  <audio id="bg-music" loop>
+    <source src="Dil Tu Jaan Tu.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- ================= LANDING PAGE ================= -->
+  <section class="hero" id="landing">
+    <h1>Hie maity🌷</h1>
+    <p>
+      Ye apke husn ka jo noor hai<br>
+      Dekh ker lagta hai jese yahi kohinoor hai<br>
+    </p>
+    <button onclick="enterSite()">Come here… 💕</button>
+  </section>
+
+  <!-- ================= MAIN WEBSITE ================= -->
+  <div id="main-site" class="hidden">
+
+    <!-- Story -->
+    <section class="section">
+      <h2 class="story-title" onclick="showStory()">Our Little Story 💕</h2>
+
+      <p>
+        Tumko yaad hai daily hum shaam ko chuti ke baad tumhara wait karte the uss corner meh <br>
+        Phir tum udher seh aati thi , Phir tum jaati thi aur hum tumhare piche piche aate the aadha dur tumko chorke
+        aate the <br>
+        Abb tum idher hai nahi aur humbhi hai nahi per tumhara wo nakchadi ke tarah muhh bana na bohot miss karte hai
+        <br>
+      </p>
+
+      <div class="story-photos">
+        <img src="gu1.jpeg" class="photo hidden story-img">
+        <img src="gu2.jpeg" class="photo hidden story-img">
+        <img src="gu3.jpeg" class="photo hidden story-img">
+      </div>
+
+      <p>
+
+      <p style="font-family: 'Playfair Display', serif; color: #e75480;">Click the head section babe 💋💗</p>
+      </p>
+    </section>
+    <!-- Memory Lane + Reasons -->
+    <section class="section">
+      <h2>Memory Lane 💗</h2>
+
+      <div class="memory-item">
+        <div class="memory-text">
+          <h3>Muskaan ki mushkurahat 💫</h3>
+          <p>
+            Tumahra smile dekh kerke <br>
+            dil ka har kona body ka har cell tumhara naam ke he jesa muskurane lagta hai
+          </p>
+        </div>
+        <video src="gu5.mp4" controls class="memory-video"></video>
+      </div>
+
+      <div class="memory-item reverse">
+        <img src="gu4.jpeg" class="memory-img">
+        <div class="memory-text">
+          <h3>Where i fall in love with you 💗</h3>
+          <p>
+            Tumhe pata hai tum bachpan meh kitni pyari lagti thi , aaj bhi lagti hai thora thora
+          </p>
+        </div>
+      </div>
+
+      <div class="memory-item">
+        <div class="memory-text">
+          <h3>Your place in my eyes 🌷</h3>
+          <p>
+            Tum <br>
+            Meri yaadon me ho to tum <br>
+            Meri har waadon me ho tum <br>
+            Tum ho bas tum ho <br>
+            Meri junuhhh ho tum <br>
+            Meri har rooh ho tum <br>
+            Mera fitoor ho tum <br>
+            Meri sukkoon ho tum <br>
+            Agar mai shayar toh sayri ho tum <br>
+            Agar poet toh poetry ho tum <br>
+            Agar mai singer to Meri dhun h tu <br>
+            Meri cute si pyarri si sabse pyari jag se nyari moon h tu
+          </p>
+        </div>
+        <video src="gu6.mp4" controls class="memory-video"></video>
+      </div>
+
+    </section>
+
+    <section class="section">
+      <h2>Kuch toh hai dekh lo 🎁</h2>
+
+      <div class="gift" onclick="openGift()">🎁</div>
+
+      <p id="gift-text" class="hidden">
+        Matty,<br><br>
+        Sorry nakchadi😔 <br>
+
+        Hum kbhi kbhi tmko bhut preshan kr dete hai anjane me hmse jo bhi hua h jo tmko hurt kiya mera koi behaviour <br>
+        sabke liye sorry🥺 <br>
+        Hum kosis krte hai nhi krne hai but kbhi kbhi ho jata hai <br>
+        Sorry betuu😗 <br>
+
+        Love youuuuhhhh mera bachha😙 <br>
+      </p>
+
+      <video id="gift-video" class="hidden" controls playsinline>
+        <source src="gu7.mp4" type="video/mp4">
+      </video>
+
+    </section>
+    <button id="music-btn" onclick="toggleMusic()">🔊</button>
+
+    <!-- Final -->
+    <section class="final">
+      <h2>One Last Thing…</h2>
+      <p>
+        If I could give you one thing in life,<br>
+        it would be the ability to see yourself<br>
+        the way I see you —<br><br>
+        gentle, beautiful,<br>
+        and worth choosing…<br>
+        every single day.
+      </p>
+
+      <span>
+        Always yours,<br>
+        <b>Gulshan</b><br>
+        Jab man kre dekh lena 💗
+      </span>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+  <div class="hearts"></div>
+
+</body>
+
+</html>
